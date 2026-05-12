@@ -6,7 +6,7 @@ pipeline {
         DOCKERHUB_CREDENTIALS = 'dockerhub-creds'
 
         // Your Docker Hub username/repo
-        APP_NAME = "KhushiJigali/dockerexperiment"
+        APP_NAME = "khushijigali/dockerexperiment"
     }
 
     stages {
